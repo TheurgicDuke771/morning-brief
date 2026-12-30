@@ -1,0 +1,14 @@
+# made by the scripts: your reading history, output and downloads
+out/
+fonts/
+state.json
+state.tmp
+readeck-read-queue.json
+readeck-read-queue.tmp
+*.log
+__pycache__/
+# never commit a key
+*token*
+
+# your own values, see settings.py
+settings_local.py
